@@ -1,4 +1,4 @@
-# Email Automation
+# Email Automation 
 
 <img width="1918" height="820" alt="email automation" src="https://github.com/user-attachments/assets/d5d6f67c-cf7c-4ba1-bfd1-371f45f2d2b2" />
 
